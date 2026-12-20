@@ -1,0 +1,23 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "datavideo-dvip",
+	"name": "datavideo-dvip",
+	"shortname": "dvip",
+	"description": "Control Datavideo vision mixers over DVIP",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-datavideo-dvip.git",
+	"bugs": "https://github.com/bitfocus/companion-module-datavideo-dvip/issues",
+	"maintainers": [{ "name": "Rose O" }],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Datavideo",
+	"products": ["DVIP"],
+	"keywords": ["Vision Mixer"]
+}

@@ -1,28 +1,30 @@
 {
 	"name": "datavideo-dvip",
-	"version": "1.0.0",
-	"api_version": "1.0.0",
-	"keywords": [
-		"Vision Mixer"
-	],
-	"manufacturer": "Datavideo",
-	"product": "DVIP",
-	"shortname": "dvip",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"test": "node --test test/*.test.js",
+		"package": "companion-module-build"
 	},
+	"license": "MIT",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-datavideo-dvip.git"
 	},
-	"author": "Rose O",
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-datavideo-dvip/issues"
+	"engines": {
+		"node": "^22.20",
+		"yarn": "^4"
 	},
-	"homepage": "https://github.com/bitfocus/companion-module-datavideo-dvip#readme",
 	"dependencies": {
+		"@companion-module/base": "~2.1.3",
 		"color-convert": "^2.0.1"
-	}
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.1.1",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
